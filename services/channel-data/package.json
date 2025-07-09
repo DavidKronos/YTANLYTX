@@ -1,0 +1,23 @@
+{
+  "name": "channel-data-service",
+  "version": "0.1.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "googleapis": "^152.0.0",
+    "mongoose": "^8.16.2"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.28.0",
+    "@jest/globals": "^30.0.4",
+    "babel-jest": "^30.0.4",
+    "jest": "^30.0.4",
+    "supertest": "^7.1.3"
+  }
+}

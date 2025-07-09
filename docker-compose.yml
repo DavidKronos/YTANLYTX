@@ -1,0 +1,34 @@
+# Docker Compose for Local Development
+# This file starts the frontend, auth, and channel-data services.
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./src:/app/src
+    working_dir: /app
+    command: ["npm", "run", "dev", "--", "--host"]
+    depends_on:
+      - auth
+      - channel-data
+  auth:
+    build:
+      context: ./services/auth
+      dockerfile: Dockerfile
+    ports:
+      - "4001:4001"
+    working_dir: /app
+    command: ["npm", "start"]
+    restart: unless-stopped
+  channel-data:
+    build:
+      context: ./services/channel-data
+      dockerfile: Dockerfile
+    ports:
+      - "4002:4002"
+    working_dir: /app
+    command: ["npm", "start"]
+    restart: unless-stopped

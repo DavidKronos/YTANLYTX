@@ -13,7 +13,7 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 
-Project plan:
+##Project plan:
 youtube-analytics-platform/
 │
 ├── services/
@@ -53,9 +53,8 @@ Build admin/notification features.
 Harden security and monitoring.
 
 
-Current Overview:
-Project Purpose
-This project is a microservices-based YouTube channel analytics visualizer. It lets users view analytics for YouTube channels through a modern web interface.
+#Current Overview:
+Project Purpose - This project is a microservices-based YouTube channel analytics visualizer. It lets users view analytics for YouTube channels through a modern web interface.
 
 Structure
 Frontend (Vite + React)

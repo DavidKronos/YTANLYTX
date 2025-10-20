@@ -1,5 +1,5 @@
 # Dockerfile for Vite React Frontend
-FROM node:20-alpine
+FROM node:25-alpine
 WORKDIR /app
 COPY package*.json ./
 RUN npm install
